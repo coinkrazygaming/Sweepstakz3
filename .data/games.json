@@ -1,0 +1,202 @@
+[
+  {
+    "id": "game_vqhsn0ha2",
+    "providerId": "prov_f6992szto",
+    "name": "Gates of Olympus - Pragmatic Play",
+    "rtp": 96.5,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_jz5p7i5g0",
+    "providerId": "prov_f6992szto",
+    "name": "Book of Ra - Pragmatic Play",
+    "rtp": 95.1,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_vu099fp8c",
+    "providerId": "prov_f6992szto",
+    "name": "Sweet Bonanza - Pragmatic Play",
+    "rtp": 96.48,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_q8gpx2743",
+    "providerId": "prov_f6992szto",
+    "name": "Big Bass Bonanza - Pragmatic Play",
+    "rtp": 96.71,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_bzy67b3mc",
+    "providerId": "prov_f6992szto",
+    "name": "Live Blackjack - Pragmatic Play",
+    "rtp": 99,
+    "category": "Table Games",
+    "enabled": true
+  },
+  {
+    "id": "game_nuvpz6iey",
+    "providerId": "prov_z1wkkvanm",
+    "name": "Gates of Olympus - BGaming",
+    "rtp": 96.5,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_fnquhirhj",
+    "providerId": "prov_z1wkkvanm",
+    "name": "Book of Ra - BGaming",
+    "rtp": 95.1,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_s05r224nh",
+    "providerId": "prov_z1wkkvanm",
+    "name": "Sweet Bonanza - BGaming",
+    "rtp": 96.48,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_dppa0l3n9",
+    "providerId": "prov_z1wkkvanm",
+    "name": "Big Bass Bonanza - BGaming",
+    "rtp": 96.71,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_or78iey7t",
+    "providerId": "prov_z1wkkvanm",
+    "name": "Live Blackjack - BGaming",
+    "rtp": 99,
+    "category": "Table Games",
+    "enabled": true
+  },
+  {
+    "id": "game_mbbonvmj2",
+    "providerId": "prov_zg3yk864s",
+    "name": "Gates of Olympus - Microgaming",
+    "rtp": 96.5,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_o2e2hlp90",
+    "providerId": "prov_zg3yk864s",
+    "name": "Book of Ra - Microgaming",
+    "rtp": 95.1,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_im949mdc5",
+    "providerId": "prov_zg3yk864s",
+    "name": "Sweet Bonanza - Microgaming",
+    "rtp": 96.48,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_ukde1c774",
+    "providerId": "prov_zg3yk864s",
+    "name": "Big Bass Bonanza - Microgaming",
+    "rtp": 96.71,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_8l43458iu",
+    "providerId": "prov_zg3yk864s",
+    "name": "Live Blackjack - Microgaming",
+    "rtp": 99,
+    "category": "Table Games",
+    "enabled": true
+  },
+  {
+    "id": "game_ot5o8m19c",
+    "providerId": "prov_gdwkskxsd",
+    "name": "Gates of Olympus - NetEnt",
+    "rtp": 96.5,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_xnwi2cww7",
+    "providerId": "prov_gdwkskxsd",
+    "name": "Book of Ra - NetEnt",
+    "rtp": 95.1,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_8k04p1k6n",
+    "providerId": "prov_gdwkskxsd",
+    "name": "Sweet Bonanza - NetEnt",
+    "rtp": 96.48,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_vv9bti99l",
+    "providerId": "prov_gdwkskxsd",
+    "name": "Big Bass Bonanza - NetEnt",
+    "rtp": 96.71,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_kw3wfpv5m",
+    "providerId": "prov_gdwkskxsd",
+    "name": "Live Blackjack - NetEnt",
+    "rtp": 99,
+    "category": "Table Games",
+    "enabled": true
+  },
+  {
+    "id": "game_zsv4hl1qn",
+    "providerId": "prov_cmgoqmidr",
+    "name": "Gates of Olympus - Playtech",
+    "rtp": 96.5,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_4jej8kear",
+    "providerId": "prov_cmgoqmidr",
+    "name": "Book of Ra - Playtech",
+    "rtp": 95.1,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_kzjn8yp13",
+    "providerId": "prov_cmgoqmidr",
+    "name": "Sweet Bonanza - Playtech",
+    "rtp": 96.48,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_m24uw6pqo",
+    "providerId": "prov_cmgoqmidr",
+    "name": "Big Bass Bonanza - Playtech",
+    "rtp": 96.71,
+    "category": "Slots",
+    "enabled": true
+  },
+  {
+    "id": "game_lcyax94mi",
+    "providerId": "prov_cmgoqmidr",
+    "name": "Live Blackjack - Playtech",
+    "rtp": 99,
+    "category": "Table Games",
+    "enabled": true
+  }
+]

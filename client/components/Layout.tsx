@@ -43,7 +43,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
             {/* CTA Buttons - Desktop */}
             <div className="hidden md:flex items-center gap-3">
-              <button className="btn-ghost text-sm">Sign In</button>
+              <Link to="/login" className="btn-ghost text-sm">
+                Admin Login
+              </Link>
               <button className="btn-primary text-sm">Get Started</button>
             </div>
 
@@ -74,7 +76,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </Link>
               ))}
               <div className="flex gap-3 pt-4 border-t border-border">
-                <button className="btn-ghost text-sm flex-1">Sign In</button>
+                <Link to="/login" className="btn-ghost text-sm flex-1 text-center">
+                  Admin Login
+                </Link>
                 <button className="btn-primary text-sm flex-1">Get Started</button>
               </div>
             </div>

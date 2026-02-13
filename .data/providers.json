@@ -1,0 +1,37 @@
+[
+  {
+    "id": "prov_f6992szto",
+    "name": "Pragmatic Play",
+    "apiKey": "key_l8oxr5m4vwg",
+    "status": "active",
+    "gameCount": 500
+  },
+  {
+    "id": "prov_z1wkkvanm",
+    "name": "BGaming",
+    "apiKey": "key_xxfm9zlbnb",
+    "status": "active",
+    "gameCount": 300
+  },
+  {
+    "id": "prov_zg3yk864s",
+    "name": "Microgaming",
+    "apiKey": "key_gxv6hzhbdb5",
+    "status": "active",
+    "gameCount": 400
+  },
+  {
+    "id": "prov_gdwkskxsd",
+    "name": "NetEnt",
+    "apiKey": "key_nv7gavz9e2f",
+    "status": "active",
+    "gameCount": 350
+  },
+  {
+    "id": "prov_cmgoqmidr",
+    "name": "Playtech",
+    "apiKey": "key_6vglioooyg",
+    "status": "active",
+    "gameCount": 450
+  }
+]
