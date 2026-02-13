@@ -1,6 +1,6 @@
 import "./global.css";
 
-import { createRoot } from "react-dom/client";
+import { createRoot, Root } from "react-dom/client";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -49,24 +49,36 @@ export const App = () => (
   </QueryClientProvider>
 );
 
-// Initialize the app with persistent root tracking across HMR
-function initializeApp() {
-  const rootElement = document.getElementById("root");
-  if (!rootElement) return;
-
-  // Use window to store root instance - persists across HMR reloads
-  const key = "__REACT_ROOT__";
-  if (!(window as any)[key]) {
-    (window as any)[key] = createRoot(rootElement);
+// Global root instance - stored on window to persist across HMR
+declare global {
+  interface Window {
+    __APP_ROOT__?: Root;
   }
-
-  const root = (window as any)[key];
-  root.render(<App />);
 }
 
-// Initialize when DOM is ready
+function renderApp() {
+  const rootEl = document.getElementById("root");
+  if (!rootEl) return;
+
+  // Get or create root instance
+  if (!window.__APP_ROOT__) {
+    window.__APP_ROOT__ = createRoot(rootEl);
+  }
+
+  // Render app
+  window.__APP_ROOT__.render(<App />);
+}
+
+// Render when DOM is ready
 if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", initializeApp);
+  document.addEventListener("DOMContentLoaded", renderApp, { once: true });
 } else {
-  initializeApp();
+  renderApp();
+}
+
+// Handle Vite HMR without remounting
+if (import.meta.hot) {
+  import.meta.hot.accept(() => {
+    renderApp();
+  });
 }
