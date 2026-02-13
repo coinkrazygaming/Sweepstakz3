@@ -1,11 +1,11 @@
 import "./global.css";
 
-import { Toaster } from "@/components/ui/toaster";
 import { createRoot } from "react-dom/client";
+import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { AuthProvider } from "@/contexts/AuthContext";
 import { ProtectedRoute } from "@/components/ProtectedRoute";
 
@@ -19,7 +19,7 @@ import AdminDashboard from "./pages/AdminDashboard";
 
 const queryClient = new QueryClient();
 
-const App = () => (
+export const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
@@ -49,4 +49,27 @@ const App = () => (
   </QueryClientProvider>
 );
 
-createRoot(document.getElementById("root")!).render(<App />);
+// Mount the app only once and handle HMR properly
+let rootContainer: ReturnType<typeof createRoot> | null = null;
+
+function mountApp() {
+  const rootElement = document.getElementById("root");
+  if (rootElement) {
+    if (!rootContainer) {
+      rootContainer = createRoot(rootElement);
+    }
+    rootContainer.render(<App />);
+  }
+}
+
+// Mount on initial load
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", mountApp);
+} else {
+  mountApp();
+}
+
+// Handle HMR updates
+if (import.meta.hot) {
+  import.meta.hot.accept();
+}
