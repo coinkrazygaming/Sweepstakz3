@@ -13,7 +13,7 @@ import {
 import {
   Search,
   Filter,
-  Toggle2,
+  ToggleRight,
   TrendingUp,
   Users,
   Coins,
@@ -261,7 +261,7 @@ export default function Operator() {
                       </td>
                       <td className="py-4 px-4">
                         <button className="inline-flex items-center gap-2 text-gaming-purple hover:text-gaming-purple/80 transition-colors">
-                          <Toggle2 className="w-4 h-4" />
+                          <ToggleRight className="w-4 h-4" />
                           <span className="text-xs">Toggle</span>
                         </button>
                       </td>
