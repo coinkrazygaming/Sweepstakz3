@@ -57,6 +57,14 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Gaming platform specific colors
+        gaming: {
+          gold: "hsl(var(--gaming-gold))",
+          purple: "hsl(var(--gaming-purple))",
+          deep: "hsl(var(--gaming-deep))",
+          success: "hsl(var(--gaming-success))",
+          warning: "hsl(var(--gaming-warning))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -80,10 +88,24 @@ export default {
             height: "0",
           },
         },
+        pulse: {
+          "0%, 100%": { opacity: "1" },
+          "50%": { opacity: "0.5" },
+        },
+        glow: {
+          "0%, 100%": { boxShadow: "0 0 10px rgba(168, 85, 247, 0.3)" },
+          "50%": { boxShadow: "0 0 20px rgba(168, 85, 247, 0.6)" },
+        },
+        shimmer: {
+          "0%": { backgroundPosition: "-1000px 0" },
+          "100%": { backgroundPosition: "1000px 0" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        glow: "glow 2s ease-in-out infinite",
+        shimmer: "shimmer 2s infinite",
       },
     },
   },

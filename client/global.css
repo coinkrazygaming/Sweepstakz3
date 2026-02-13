@@ -1,5 +1,5 @@
 /** @import must precede all other statements */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -7,94 +7,102 @@
 
 @layer base {
   /**
-   * Tailwind CSS theme
+   * Gaming Platform Theme
    * tailwind.config.ts expects the following color variables to be expressed as HSL values.
    * A different format will require also updating the theme in tailwind.config.ts.
-  */
+   */
   :root {
+    /* Light mode colors */
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 215 16% 18%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 215 16% 18%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 215 16% 18%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 270 55% 36%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 45 100% 51%;
+    --secondary-foreground: 215 16% 18%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 213 14% 85%;
+    --muted-foreground: 215 8% 40%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 270 55% 36%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 213 14% 91%;
+    --input: 213 14% 95%;
+    --ring: 270 55% 36%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
 
-    --sidebar-background: 0 0% 98%;
+    --sidebar-background: 215 17% 98%;
+    --sidebar-foreground: 215 16% 18%;
+    --sidebar-primary: 270 55% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 100% 51%;
+    --sidebar-accent-foreground: 215 16% 18%;
+    --sidebar-border: 213 14% 88%;
+    --sidebar-ring: 270 55% 36%;
 
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    /* Gaming platform specific colors */
+    --gaming-gold: 45 100% 51%;
+    --gaming-purple: 270 55% 36%;
+    --gaming-deep: 215 27% 18%;
+    --gaming-success: 142 72% 29%;
+    --gaming-warning: 39 100% 50%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 215 27% 18%;
+    --foreground: 0 0% 95%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 215 27% 22%;
+    --card-foreground: 0 0% 95%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 215 27% 22%;
+    --popover-foreground: 0 0% 95%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 270 60% 55%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 45 100% 51%;
+    --secondary-foreground: 215 27% 18%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 215 20% 40%;
+    --muted-foreground: 215 10% 70%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 270 60% 55%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 62.8% 30.6%;
+    --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
+    --border: 215 20% 30%;
+    --input: 215 20% 28%;
+    --ring: 270 60% 55%;
+
+    --sidebar-background: 215 27% 15%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 270 60% 55%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 45 100% 51%;
+    --sidebar-accent-foreground: 215 27% 18%;
+    --sidebar-border: 215 20% 25%;
+    --sidebar-ring: 270 60% 55%;
+
+    --gaming-gold: 45 100% 51%;
+    --gaming-purple: 270 60% 55%;
+    --gaming-deep: 215 27% 18%;
+    --gaming-success: 142 72% 29%;
+    --gaming-warning: 39 100% 50%;
   }
 }
 
@@ -103,8 +111,13 @@
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground;
+    font-feature-settings: "rounding" 1;
   }
 
   :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
@@ -116,5 +129,95 @@
   code {
     overflow-x: auto;
     white-space: pre;
+  }
+
+  /* Heading styles */
+  h1 {
+    @apply text-4xl font-bold tracking-tight;
+  }
+
+  h2 {
+    @apply text-3xl font-bold tracking-tight;
+  }
+
+  h3 {
+    @apply text-2xl font-semibold tracking-tight;
+  }
+
+  h4 {
+    @apply text-xl font-semibold;
+  }
+
+  h5 {
+    @apply text-lg font-semibold;
+  }
+
+  h6 {
+    @apply text-base font-semibold;
+  }
+}
+
+@layer components {
+  /* Button variants */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-primary text-primary-foreground px-6 py-3 font-semibold transition-all hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border-2 border-gaming-gold bg-transparent text-gaming-gold px-6 py-3 font-semibold transition-all hover:bg-gaming-gold/10 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-lg border-2 border-foreground bg-transparent text-foreground px-6 py-3 font-semibold transition-all hover:bg-foreground/10 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-lg bg-transparent text-foreground px-6 py-3 font-semibold transition-all hover:bg-muted disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Card variants */
+  .card-elevated {
+    @apply bg-card text-card-foreground rounded-xl border border-border shadow-lg;
+  }
+
+  .card-outline {
+    @apply bg-transparent text-foreground rounded-xl border-2 border-gaming-purple/20;
+  }
+
+  /* Gaming accent */
+  .gaming-accent {
+    @apply text-gaming-gold;
+  }
+
+  .gaming-accent-bg {
+    @apply bg-gaming-gold/10;
+  }
+
+  /* Section styling */
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20;
+  }
+
+  /* Gradient backgrounds */
+  .gradient-gaming {
+    @apply bg-gradient-to-br from-gaming-purple via-gaming-deep to-gaming-deep;
+  }
+
+  .gradient-accent {
+    @apply bg-gradient-to-r from-gaming-purple to-gaming-gold;
+  }
+
+  /* Text gradients */
+  .text-gradient {
+    @apply bg-gradient-to-r from-gaming-purple to-gaming-gold bg-clip-text text-transparent;
+  }
+
+  /* Glow effect */
+  .glow-purple {
+    @apply shadow-lg shadow-gaming-purple/20;
+  }
+
+  .glow-gold {
+    @apply shadow-lg shadow-gaming-gold/20;
   }
 }

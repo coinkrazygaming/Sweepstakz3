@@ -1,5 +1,7 @@
-import { useLocation } from "react-router-dom";
+import Layout from "@/components/Layout";
+import { useLocation, Link } from "react-router-dom";
 import { useEffect } from "react";
+import { Home, ArrowRight } from "lucide-react";
 
 const NotFound = () => {
   const location = useLocation();
@@ -12,15 +14,36 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">404</h1>
-        <p className="text-xl text-gray-600 mb-4">Oops! Page not found</p>
-        <a href="/" className="text-blue-500 hover:text-blue-700 underline">
-          Return to Home
-        </a>
+    <Layout>
+      <div className="flex-1 flex items-center justify-center py-20">
+        <div className="text-center max-w-lg px-4">
+          <div className="text-7xl font-bold text-gaming-purple mb-4">404</div>
+          <h1 className="text-4xl font-bold mb-4">Page Not Found</h1>
+          <p className="text-lg text-muted-foreground mb-8">
+            The page you're looking for doesn't exist. This might be a page we're still
+            building, or it may have been moved.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link to="/" className="btn-primary">
+              <Home className="w-4 h-4 mr-2" />
+              Return Home
+            </Link>
+            <button className="btn-secondary">
+              Contact Support <ArrowRight className="w-4 h-4 ml-2" />
+            </button>
+          </div>
+
+          {/* Placeholder notice */}
+          <div className="mt-12 card-outline p-6">
+            <p className="text-sm text-muted-foreground">
+              <span className="font-semibold">Tip:</span> Are you looking for a specific feature?
+              Ask us to build it! This platform is designed to be extended with your custom pages
+              and functionality.
+            </p>
+          </div>
+        </div>
       </div>
-    </div>
+    </Layout>
   );
 };
 
