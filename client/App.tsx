@@ -49,27 +49,24 @@ export const App = () => (
   </QueryClientProvider>
 );
 
-// Mount the app only once and handle HMR properly
-let rootContainer: ReturnType<typeof createRoot> | null = null;
-
-function mountApp() {
+// Initialize the app with persistent root tracking across HMR
+function initializeApp() {
   const rootElement = document.getElementById("root");
-  if (rootElement) {
-    if (!rootContainer) {
-      rootContainer = createRoot(rootElement);
-    }
-    rootContainer.render(<App />);
+  if (!rootElement) return;
+
+  // Use window to store root instance - persists across HMR reloads
+  const key = "__REACT_ROOT__";
+  if (!(window as any)[key]) {
+    (window as any)[key] = createRoot(rootElement);
   }
+
+  const root = (window as any)[key];
+  root.render(<App />);
 }
 
-// Mount on initial load
+// Initialize when DOM is ready
 if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", mountApp);
+  document.addEventListener("DOMContentLoaded", initializeApp);
 } else {
-  mountApp();
-}
-
-// Handle HMR updates
-if (import.meta.hot) {
-  import.meta.hot.accept();
+  initializeApp();
 }
